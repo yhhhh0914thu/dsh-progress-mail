@@ -1,0 +1,31 @@
+[
+  {
+    "jobId": "demo",
+    "eventId": "stage-95",
+    "status": "milestone",
+    "progressPercent": 95
+  },
+  {
+    "mode": "preview",
+    "jobId": "demo",
+    "eventId": "stage-95",
+    "status": "milestone",
+    "progressPercent": 95
+  },
+  {
+    "mode": "draft",
+    "jobId": "demo",
+    "eventId": "pause",
+    "status": "blocked",
+    "share": [
+      "blocker"
+    ],
+    "blocker": "Waiting for review"
+  },
+  {
+    "mode": "check",
+    "jobId": "demo",
+    "eventId": "done",
+    "status": "completed"
+  }
+]

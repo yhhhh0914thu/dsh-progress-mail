@@ -1,0 +1,17 @@
+# Enabling a real approval exposes the full pending email to the host.
+config:
+  enabled: false
+  ownerConfirmed: false
+  ownerAddress: owner@example.invalid
+  fromAddress: bot@example.invalid
+  smtpHost: smtp.example.invalid
+  smtpPort: 465
+  smtpSecurity: implicit
+  smtpUsername: bot@example.invalid
+  passwordEnv: DSH_PROGRESS_MAIL_PASSWORD
+  passwordPolicy: preserve
+  ledgerDir: ""
+  timeoutMs: 60000
+  minIntervalMs: 60000
+  authorizationMode: approval
+  sendRules: []

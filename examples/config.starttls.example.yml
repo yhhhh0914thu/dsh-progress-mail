@@ -1,0 +1,16 @@
+config:
+  enabled: false
+  ownerConfirmed: false
+  ownerAddress: owner@example.invalid
+  fromAddress: bot@example.invalid
+  smtpHost: smtp.example.invalid
+  smtpPort: 587
+  smtpSecurity: starttls
+  smtpUsername: bot@example.invalid
+  passwordEnv: DSH_PROGRESS_MAIL_PASSWORD
+  passwordPolicy: preserve
+  ledgerDir: ""
+  timeoutMs: 60000
+  minIntervalMs: 60000
+  authorizationMode: disabled
+  sendRules: []

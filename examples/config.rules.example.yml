@@ -1,0 +1,23 @@
+# Intentionally inactive. Install the disabled profile first.
+# Replace the entire sample rule with one reviewed event before enabling.
+config:
+  enabled: false
+  ownerConfirmed: false
+  ownerAddress: owner@example.invalid
+  fromAddress: bot@example.invalid
+  smtpHost: smtp.example.invalid
+  smtpPort: 465
+  smtpSecurity: implicit
+  smtpUsername: bot@example.invalid
+  passwordEnv: DSH_PROGRESS_MAIL_PASSWORD
+  passwordPolicy: preserve
+  ledgerDir: ""
+  timeoutMs: 60000
+  minIntervalMs: 60000
+  authorizationMode: rules
+  sendRules:
+    - jobId: demo
+      eventId: stage-95
+      status: milestone
+      consent: false
+      binding: "REPLACE_WITH_REVIEWED_PREVIEW_FINGERPRINT"
